@@ -4,8 +4,6 @@ import game.Collidable.Direction;
 import game.actors.Box;
 
 public class Game {
-
-	private 
 	
 	public static void main(String args[]) {
 		Game game = new Game();

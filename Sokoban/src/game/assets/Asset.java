@@ -1,5 +1,5 @@
 package game.assets;
 
-public interface Asset {
-
+public abstract class Asset {
+	
 }
